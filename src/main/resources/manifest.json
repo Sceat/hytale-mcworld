@@ -6,5 +6,6 @@
   "Description": "Minecraft world importer for Hytale",
   "Authors": [{"Name": "AresRPG"}],
   "ServerVersion": "*",
+  "IncludesAssetPack": true,
   "Dependencies": {}
 }
