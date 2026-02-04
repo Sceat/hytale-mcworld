@@ -1,0 +1,10 @@
+{
+  "Group": "AresRPG",
+  "Name": "mcworld",
+  "Version": "1.0.0",
+  "Main": "com.aresrpg.mcworld.MCWorldPlugin",
+  "Description": "Minecraft world importer for Hytale",
+  "Authors": [{"Name": "AresRPG"}],
+  "ServerVersion": "*",
+  "Dependencies": {}
+}

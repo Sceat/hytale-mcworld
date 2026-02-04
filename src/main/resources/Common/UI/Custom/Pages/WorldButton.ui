@@ -1,0 +1,6 @@
+$C = "../Common.ui";
+
+$C.@TextButton #SelectButton {
+  Text: "World Name";
+  Anchor: (Height: 45, Bottom: 6);
+}
